@@ -1,7 +1,6 @@
 # Wanaka Haus — booking MCP server
 
-Book [Wanaka Haus](https://wanakahaus.nz), an architect-designed Passive House
-holiday rental in Wānaka, New Zealand (sleeps 8, 4 bedrooms), directly from any
+Book [Wanaka Haus](https://wanakahaus.nz), an Architectural Passive home holiday rental in Wānaka, New Zealand (sleeps 8, 4 bedrooms), directly from any
 MCP-capable agent. No API key, account or registration — payment happens on a
 hosted Stripe Checkout page, so the agent never touches card data.
 

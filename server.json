@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "nz.wanakahaus/booking",
-  "description": "Book Wanaka Haus, a Passive House rental in Wānaka NZ. Availability, quotes, Stripe checkout.",
-  "version": "1.0.0",
+  "description": "Book Wanaka Haus, an Architectural Passive home in Wānaka NZ. Availability, quotes, Stripe checkout.",
+  "version": "1.0.1",
   "websiteUrl": "https://wanakahaus.nz",
   "remotes": [
     {
